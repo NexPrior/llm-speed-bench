@@ -122,3 +122,7 @@ latency for streaming runs.
 criteria, 1 when the benchmark finishes with other outcomes, and 2 for invalid
 arguments or file errors. See [measurement definitions](docs/measurement.md)
 for formulas and interpretation.
+
+## License
+
+llm-speed-bench is distributed under the [MIT License](LICENSE).

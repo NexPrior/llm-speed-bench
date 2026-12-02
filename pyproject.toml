@@ -7,6 +7,8 @@ name = "llm-speed-bench"
 version = "0.1.0"
 description = "Replay workloads and measure client-observed latency and throughput of LLM APIs."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = ["aiohttp>=3.14.5,<4"]
 classifiers = [
