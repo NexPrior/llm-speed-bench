@@ -1,0 +1,2 @@
+include docs/measurement.md
+include examples/pilot.jsonl examples/warmup.jsonl
